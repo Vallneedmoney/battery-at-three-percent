@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the make.fun bounty entry line to /output/entry.txt."""
+"""Write the battery's 3% verdict to /output/entry.txt for make.fun."""
 
 import os
 
